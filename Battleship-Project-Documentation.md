@@ -48,6 +48,7 @@ These are the CS files that will also be stored in the src folder but in another
 ### 4. Are some files (code or resources) not being used or not needed?
 - From the bug fixing that the team had performed, all codes and resources are very important for the BattleShips Game to run. In fact, more files will need to be added and all of the codes were full utilised.
 ### 5. Is there a need to perform any conversion of codes? What are the tools we can use to convert the codes?
+The team does not have to perform any conversion of codes since the codes are in C# that the team had learnt before, therefore the team members can understand the meaning of the codes and conversion of codes is not necessary. There are many tools that can be used to convert the codes. One of it is .NET Code Conversion, it can convert few languages such as Ruby, Python, Boo, C# and VB.NET.
 ### 6. What coding standards should we used for the project? 
 The team is using C# programming that can be learn from internet, Object-Oriented Programming course. The team will need to know basic knowledge about C# programming such as what are classes, enumeration, how to create List, Methods, Properties, Looping and many more. The research can be done to learn more and at the same time fixing the bugs of the BattleShips Game.
 ### 7. Are there any obvious TODO, BUG or FIXME comments in the code base that we should know about? 
