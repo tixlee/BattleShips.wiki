@@ -9,12 +9,12 @@
 
 1. Lee Jia Jun --------- 2. Jason Goh --------- 3. Robin Vashisht
 
-2. List of functional issues. What works the way it should and what does not? 
-3. List of all the files, description of files and where to stored them?
-4. Are some files (code or resources) not being used or not needed?
-5. Is there a need to perform any conversion of codes? What are the tools we can use to convert the codes?
-6. What coding standards should we used for the project? 
-7. Are there any obvious TODO, BUG or FIXME comments in the code base that we should know about? 
+### 2. List of functional issues. What works the way it should and what does not? 
+### 3. List of all the files, description of files and where to stored them?
+### 4. Are some files (code or resources) not being used or not needed?
+### 5. Is there a need to perform any conversion of codes? What are the tools we can use to convert the codes?
+### 6. What coding standards should we used for the project? 
+### 7. Are there any obvious TODO, BUG or FIXME comments in the code base that we should know about? 
 ### 8. How much of the code has been documented, and once converted what needs to be done.
-###9. List of extension ideas and new features that could be added.
+### 9. List of extension ideas and new features that could be added.
 
