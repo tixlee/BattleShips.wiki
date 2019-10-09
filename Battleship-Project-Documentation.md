@@ -10,7 +10,7 @@
 1. Lee Jia Jun --------- 2. Jason Goh --------- 3. Robin Vashisht
 
 ### 2. List of functional issues. What works the way it should and what does not? 
-* The code cannot be run because there are some classes and enumerations that were missing from the file. In this case, the team will have create our own classes and enumerations such as Ship.cs, ShipGame.cs, Tile.cs, TileView.cs and so on. Without these classes and enumerations, many method cannot be used.
+The code cannot be run because there are some classes and enumerations that were missing from the file. In this case, the team will have create our own classes and enumerations such as Ship.cs, ShipGame.cs, Tile.cs, TileView.cs and so on. Without these classes and enumerations, many method cannot be used.
 ### 3. List of all the files, description of files and where to stored them?
 
 These are the CS files that are stored in BattleShips folder which will not be placed into any sub-folder.
